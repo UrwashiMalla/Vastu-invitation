@@ -1,0 +1,367 @@
+@import "tailwindcss";
+
+@theme {
+  --font-script: "Great Vibes", cursive;
+  --font-allura: "Allura", cursive;
+  --font-cinzel: "Cinzel", serif;
+  --font-cinzel-dec: "Cinzel Decorative", serif;
+  --font-garamond: "Cormorant Garamond", serif;
+  --font-devanagari: "Rozha One", serif;
+  --font-yatra: "Yatra One", cursive;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+
+  /* Pastel Divine Elegance Palette */
+  --color-ivory: #FFF8ED;
+  --color-blush-pink: #F8DDE3;
+  --color-peach: #F9DCC4;
+  --color-pastel-yellow: #FFF0BF;
+  --color-mint-green: #DDEFE2;
+  --color-sky-blue: #DCECF7;
+  --color-soft-lavender: #EAE0F5;
+  --color-antique-gold: #C69B50;
+  --color-deep-maroon: #5C1F2B;
+  --color-warm-brown: #3D251E;
+}
+
+@layer utilities {
+  .font-script {
+    font-family: var(--font-script);
+  }
+  .font-allura {
+    font-family: var(--font-allura);
+  }
+  .font-cinzel {
+    font-family: var(--font-cinzel);
+  }
+  .font-cinzel-dec {
+    font-family: var(--font-cinzel-dec);
+  }
+  .font-garamond {
+    font-family: var(--font-garamond);
+  }
+  .font-devanagari {
+    font-family: var(--font-devanagari);
+  }
+  .font-yatra {
+    font-family: var(--font-yatra);
+  }
+  .font-montserrat {
+    font-family: var(--font-montserrat);
+  }
+}
+
+/* Primary Warm Ivory Temple Luxury Card Surface */
+.card-3d-luxury {
+  background:
+    radial-gradient(circle at 14% 10%, rgba(255, 240, 191, 0.42) 0%, transparent 46%),
+    radial-gradient(circle at 86% 88%, rgba(248, 221, 227, 0.36) 0%, transparent 48%),
+    linear-gradient(155deg, rgba(255, 251, 244, 0.98) 0%, rgba(255, 248, 237, 0.97) 58%, rgba(253, 242, 233, 0.97) 100%);
+  box-shadow:
+    0 28px 64px -16px rgba(92, 31, 43, 0.18),
+    0 12px 28px -10px rgba(198, 155, 80, 0.22),
+    0 0 0 1px rgba(198, 155, 80, 0.38),
+    inset 0 2px 8px rgba(255, 255, 255, 0.96),
+    inset 0 -4px 12px rgba(198, 155, 80, 0.10);
+}
+
+/* Section Pastel Variations anchored in Warm Ivory */
+.card-theme-ivory-sunlit {
+  background:
+    radial-gradient(circle at 50% 12%, rgba(255, 240, 191, 0.62) 0%, transparent 52%),
+    radial-gradient(circle at 12% 85%, rgba(248, 221, 227, 0.48) 0%, transparent 46%),
+    radial-gradient(circle at 90% 80%, rgba(249, 220, 196, 0.45) 0%, transparent 46%),
+    linear-gradient(160deg, rgba(255, 252, 245, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.card-theme-peach-blush {
+  background:
+    radial-gradient(circle at 16% 14%, rgba(249, 220, 196, 0.52) 0%, transparent 48%),
+    radial-gradient(circle at 86% 84%, rgba(248, 221, 227, 0.54) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(255, 248, 237, 0.94) 0%, rgba(255, 248, 237, 0.98) 100%);
+}
+
+.card-theme-sky-sun {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(220, 236, 247, 0.62) 0%, transparent 50%),
+    radial-gradient(circle at 84% 86%, rgba(255, 240, 191, 0.52) 0%, transparent 48%),
+    linear-gradient(155deg, rgba(255, 252, 246, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.card-theme-mint-peach {
+  background:
+    radial-gradient(circle at 14% 16%, rgba(221, 239, 226, 0.58) 0%, transparent 50%),
+    radial-gradient(circle at 88% 84%, rgba(249, 220, 196, 0.48) 0%, transparent 48%),
+    linear-gradient(160deg, rgba(255, 252, 246, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.card-theme-sky-mint {
+  background:
+    radial-gradient(circle at 14% 14%, rgba(220, 236, 247, 0.56) 0%, transparent 48%),
+    radial-gradient(circle at 86% 86%, rgba(221, 239, 226, 0.54) 0%, transparent 50%),
+    linear-gradient(155deg, rgba(255, 252, 246, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.card-theme-blush-lavender {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(248, 221, 227, 0.58) 0%, transparent 50%),
+    radial-gradient(circle at 86% 85%, rgba(234, 224, 245, 0.58) 0%, transparent 50%),
+    linear-gradient(160deg, rgba(255, 252, 246, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.card-theme-sanctuary {
+  background:
+    radial-gradient(circle at 50% 10%, rgba(255, 240, 191, 0.55) 0%, transparent 48%),
+    radial-gradient(circle at 14% 84%, rgba(249, 220, 196, 0.44) 0%, transparent 48%),
+    radial-gradient(circle at 86% 84%, rgba(234, 224, 245, 0.45) 0%, transparent 48%),
+    linear-gradient(160deg, rgba(255, 252, 246, 0.98) 0%, rgba(255, 248, 237, 0.97) 100%);
+}
+
+.tile-3d-elevated {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 248, 237, 0.94) 100%);
+  box-shadow:
+    0 10px 24px -10px rgba(92, 31, 43, 0.14),
+    0 2px 8px -2px rgba(198, 155, 80, 0.16),
+    inset 0 1px 2px rgba(255, 255, 255, 1);
+}
+
+.dreamy-glass-card {
+  background:
+    radial-gradient(circle at 12% 10%, rgba(255, 248, 237, 0.96) 0%, transparent 48%),
+    radial-gradient(circle at 88% 90%, rgba(248, 221, 227, 0.42) 0%, transparent 50%),
+    rgba(255, 251, 244, 0.94);
+  box-shadow:
+    0 24px 54px -14px rgba(92, 31, 43, 0.18),
+    0 10px 22px -8px rgba(198, 155, 80, 0.2),
+    inset 0 2px 5px rgba(255, 255, 255, 1);
+}
+
+.watercolor-bg-hero {
+  background:
+    radial-gradient(circle at 50% 25%, rgba(255, 240, 191, 0.82) 0%, transparent 48%),
+    radial-gradient(circle at 16% 22%, rgba(249, 220, 196, 0.65) 0%, transparent 45%),
+    radial-gradient(circle at 84% 24%, rgba(220, 236, 247, 0.65) 0%, transparent 45%),
+    radial-gradient(circle at 22% 82%, rgba(221, 239, 226, 0.55) 0%, transparent 48%),
+    radial-gradient(circle at 82% 82%, rgba(248, 221, 227, 0.65) 0%, transparent 50%),
+    #FFF8ED;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #8F641E 0%, #C69B50 38%, #7B5215 70%, #D4AE6A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.rose-lavender-text,
+.divine-maroon-text {
+  background: linear-gradient(135deg, #5C1F2B 0%, #8C3143 42%, #C69B50 75%, #4A1722 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.house-title-glow {
+  filter:
+    drop-shadow(0 1px 0 rgba(255, 248, 237, 0.92))
+    drop-shadow(0 3px 1px rgba(92, 31, 43, 0.28))
+    drop-shadow(0 8px 18px rgba(92, 31, 43, 0.22));
+}
+
+.heading-3d-shadow {
+  filter:
+    drop-shadow(0 1px 0 rgba(255, 248, 237, 0.88))
+    drop-shadow(0 2.5px 1px rgba(92, 31, 43, 0.25))
+    drop-shadow(0 6px 14px rgba(92, 31, 43, 0.2));
+}
+
+.heading-3d-gold-shadow {
+  filter:
+    drop-shadow(0 2px 0 rgba(36, 7, 14, 0.92))
+    drop-shadow(0 4px 8px rgba(18, 4, 8, 0.6))
+    drop-shadow(0 0 18px rgba(255, 240, 191, 0.22));
+}
+
+.heading-3d-seal {
+  text-shadow:
+    0 1px 0 rgba(255, 248, 237, 0.95),
+    0 3px 2px rgba(92, 31, 43, 0.26),
+    0 8px 18px rgba(92, 31, 43, 0.2);
+}
+
+.text-highlight-halo {
+  text-shadow: 0 1px 12px rgba(255, 248, 237, 0.95), 0 2px 24px rgba(255, 255, 255, 0.85);
+}
+
+/* Animations */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.2deg);
+  }
+}
+
+@keyframes bellSwing {
+  0%, 100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes rbShine {
+  0% {
+    background-position: 120% 0%;
+  }
+  100% {
+    background-position: -120% 0%;
+  }
+}
+
+@keyframes goldBorderShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes auroraDrift1 {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(5%, 4%, 0) scale(1.07);
+  }
+}
+
+@keyframes auroraDrift2 {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(-6%, 4%, 0) scale(0.96);
+  }
+}
+
+@keyframes auroraDrift3 {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, -5%, 0) scale(1.05);
+  }
+}
+
+@keyframes flameFlicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scaleY(1.1) scaleX(0.93);
+    opacity: 1;
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-bell-swing {
+  transform-origin: top center;
+  animation: bellSwing 4.8s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4.5s ease-in-out infinite;
+}
+
+.animate-rb-shine {
+  animation: rbShine 5s linear infinite;
+}
+
+.animate-gold-shimmer {
+  background-size: 200% 200%;
+  animation: goldBorderShimmer 6s ease infinite;
+}
+
+.animate-aurora-drift-1 {
+  animation: auroraDrift1 16s ease-in-out infinite;
+}
+
+.animate-aurora-drift-2 {
+  animation: auroraDrift2 20s ease-in-out infinite;
+}
+
+.animate-aurora-drift-3 {
+  animation: auroraDrift3 18s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin 10s linear infinite;
+}
+
+.animate-flame {
+  animation: flameFlicker 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-bell-swing,
+  .animate-pulse-glow,
+  .animate-rb-shine,
+  .animate-gold-shimmer,
+  .animate-aurora-drift-1,
+  .animate-aurora-drift-2,
+  .animate-aurora-drift-3,
+  .animate-spin-slow,
+  .animate-flame {
+    animation: none !important;
+  }
+}
+
+/* Smooth curtain fold shadows */
+.curtain-shadow-left {
+  box-shadow: inset -25px 0 35px -10px rgba(74, 23, 34, 0.25), 15px 0 30px rgba(74, 23, 34, 0.18);
+}
+
+.curtain-shadow-right {
+  box-shadow: inset 25px 0 35px -10px rgba(74, 23, 34, 0.25), -15px 0 30px rgba(74, 23, 34, 0.18);
+}
+
+/* Uniform yet overflow-safe dimensions for all 7 stacked cards */
+.stack-card-box {
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .stack-card-box {
+    min-height: 575px;
+  }
+}
+
+@media (min-width: 768px) {
+  .stack-card-box {
+    min-height: 600px;
+  }
+}

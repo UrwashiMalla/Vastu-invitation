@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Shalini Niwas Artistic Illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF0BF" />
+      <stop offset="45%" stop-color="#F8DDE3" />
+      <stop offset="100%" stop-color="#DCECF7" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#FFF8ED" />
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5C1F2B" />
+      <stop offset="50%" stop-color="#8C3143" />
+      <stop offset="100%" stop-color="#4A1722" />
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DDEFE2" />
+      <stop offset="100%" stop-color="#B9DFC5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Pastel Morning Sky -->
+  <rect width="800" height="460" fill="url(#sky)" />
+  <circle cx="145" cy="95" r="58" fill="#FFF0BF" opacity="0.85" />
+  <circle cx="670" cy="110" r="85" fill="#EAE0F5" opacity="0.55" />
+  <circle cx="400" cy="120" r="115" fill="#FFF8ED" opacity="0.45" />
+
+  <!-- Distant Trees -->
+  <ellipse cx="110" cy="310" rx="95" ry="65" fill="#C9E6D2" opacity="0.78" />
+  <ellipse cx="690" cy="305" rx="100" ry="70" fill="#D2EBE0" opacity="0.72" />
+
+  <!-- Lawn & Pathway -->
+  <rect x="0" y="340" width="800" height="120" fill="url(#lawn)" />
+  <path d="M350,350 L450,350 L520,460 L280,460 Z" fill="#FFF8ED" stroke="#C69B50" stroke-width="1.5" stroke-opacity="0.5" />
+
+  <!-- Main Villa Structure -->
+  <rect x="175" y="185" width="450" height="165" rx="8" fill="url(#wall)" stroke="#C69B50" stroke-width="2.5" stroke-opacity="0.65" />
+  <!-- Upper Terrace / Second Story -->
+  <rect x="245" y="120" width="310" height="75" rx="6" fill="#FFF8ED" stroke="#C69B50" stroke-width="2" stroke-opacity="0.6" />
+
+  <!-- Pitched Roofs -->
+  <path d="M150,192 L400,92 L650,192 Z" fill="url(#roof)" opacity="0.94" />
+  <path d="M225,126 L400,56 L575,126 Z" fill="url(#roof)" />
+
+  <!-- Grand Arched Entrance -->
+  <path d="M355,350 L355,248 A45,45 0 0 1 445,248 L445,350 Z" fill="#5C1F2B" stroke="#C69B50" stroke-width="4" />
+  <path d="M366,350 L366,254 A34,34 0 0 1 434,254 L434,350 Z" fill="#8C3143" />
+
+  <!-- Marigold & Jasmine Toran Garland over Door -->
+  <path d="M342,226 Q400,256 458,226" fill="none" stroke="#C69B50" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 10" />
+  <path d="M348,228 Q400,250 452,228" fill="none" stroke="#F8DDE3" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 14" />
+
+  <!-- Left & Right Arched Windows -->
+  <path d="M215,310 L215,248 A28,28 0 0 1 271,248 L271,310 Z" fill="#DCECF7" stroke="#C69B50" stroke-width="2.5" />
+  <path d="M529,310 L529,248 A28,28 0 0 1 585,248 L585,310 Z" fill="#DCECF7" stroke="#C69B50" stroke-width="2.5" />
+  <line x1="243" y1="220" x2="243" y2="310" stroke="#C69B50" stroke-width="1.8" />
+  <line x1="557" y1="220" x2="557" y2="310" stroke="#C69B50" stroke-width="1.8" />
+
+  <!-- Warm Entrance Lanterns -->
+  <circle cx="332" cy="260" r="9" fill="#FFF0BF" stroke="#C69B50" stroke-width="1.5" />
+  <circle cx="468" cy="260" r="9" fill="#FFF0BF" stroke="#C69B50" stroke-width="1.5" />
+
+  <!-- Blooming Garden Shrubs -->
+  <circle cx="205" cy="346" r="24" fill="#9BD0AE" />
+  <circle cx="235" cy="350" r="20" fill="#7EC097" />
+  <circle cx="565" cy="350" r="20" fill="#7EC097" />
+  <circle cx="595" cy="346" r="24" fill="#9BD0AE" />
+  <circle cx="208" cy="340" r="4" fill="#F8DDE3" />
+  <circle cx="236" cy="344" r="4" fill="#FFF0BF" />
+  <circle cx="568" cy="344" r="4" fill="#FFF0BF" />
+  <circle cx="596" cy="340" r="4" fill="#F8DDE3" />
+</svg>
